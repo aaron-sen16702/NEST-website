@@ -1,0 +1,31 @@
+<!-- src/app/navbar/navbar.html -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-success fixed-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold d-flex align-items-center" routerLink="/"><img src="/assets/logo.svg" alt="NestTech" style="height:34px;margin-right:8px">Nest Technologies</a>
+
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navMain">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMain">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/data-engineering">Data Engineering</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/gis">GIS Services</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/cybersecurity">Cybersecurity</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>

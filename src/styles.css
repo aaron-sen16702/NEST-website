@@ -1,0 +1,52 @@
+/* Global styles for NestTech demo */
+:root{
+  --accent:#e83e8c;
+  --primary:#0d6efd;
+  --bg:#f8f9fa;
+}
+html,body{height:100%;}
+body{
+  font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+  background:var(--bg);
+  margin:0;
+  padding-top:72px;
+  color:#222;
+}
+
+/* Custom cursor */
+body{cursor: url('/assets/icon-tech.svg'), auto;}
+
+/* Hero */
+.hero{background:linear-gradient(90deg, rgba(232,62,140,0.06), rgba(13,110,253,0.04));padding:60px 0;border-radius:8px;margin-top:12px}
+.hero-content{display:flex;align-items:center;gap:24px}
+.hero h1{font-size:2rem;margin:0}
+.hero .lead{color:#444}
+.hero-image img{width:140px;height:auto}
+.hero-cta .btn{margin-right:8px;font-size:1rem;padding:10px 20px}
+.hero-cta .btn-outline-light{color:#fff;border-color:#fff}
+.hero-cta .btn-outline-light:hover{background:#fff;color:#e83e8c}
+
+/* Cards */
+.cards{display:flex;gap:16px;margin:36px 0}
+.card{background:#fff;padding:20px;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,0.06);flex:1;text-align:center}
+.card img{width:140px;height:140px;margin-bottom:12px;object-fit:cover;border-radius:8px}
+.card h3{margin:8px 0}
+
+/* About / Contact */
+.about{background:#fff;padding:24px;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,0.04)}
+.contact{margin-top:20px;background:#0d6efd;color:#fff;padding:40px;border-radius:12px;box-shadow:0 6px 18px rgba(13,110,253,0.15)}
+.contact h2{color:#fff;margin-top:0}
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.contact-grid div h4{color:#fff;font-size:1.1rem;margin-bottom:8px;font-weight:600}
+.contact-grid div p{color:#e8f0ff;margin:0;line-height:1.6}
+.contact-grid div p a{color:#fff;text-decoration:none;font-weight:500}
+.contact-grid div p a:hover{text-decoration:underline}
+.contact .small{color:#ddd}
+
+/* Responsive */
+@media (max-width:800px){
+  .hero-content{flex-direction:column;text-align:center}
+  .cards{flex-direction:column}
+  .contact-grid{grid-template-columns:1fr}
+}
+
